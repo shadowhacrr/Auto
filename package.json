@@ -1,0 +1,29 @@
+{
+  "name": "telegram-boost-bot",
+  "version": "1.0.0",
+  "description": "Premium Telegram Bot - Auto Reactions & Views Booster",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "auto-reactions",
+    "views-booster"
+  ],
+  "author": "Admin",
+  "license": "MIT",
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "node-fetch": "^2.7.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
